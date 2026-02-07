@@ -1,0 +1,26 @@
+<body>{
+font-family:Times new roman;
+background-color:Blue;
+margin:0;
+}
+</body>
+<header>{
+background-color:Red;
+text-allign:center;
+padding:15px;
+}</header>
+.content{
+background-color:Green;
+margin:20px;
+padding:15px;
+border-radius:5px;
+}
+<h2>{
+color:#003366;
+}</h2>
+<footer>{
+background-color:Black;
+text-allign:center;
+padding:10px;
+}
+</footer>
